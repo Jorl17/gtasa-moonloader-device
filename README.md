@@ -1,6 +1,6 @@
 # MoonLoader Device
 
-Lets you use [MoonLoader](https://www.blast.hk/moonloader/) together with the upscaler of [SA Proper Shaders](https://www.patreon.com/djjr). Without this add-on, the upscaler is turned off as soon as MoonLoader is installed.
+Lets you use [MoonLoader](https://www.blast.hk/moonloader/) together with the upscaler of [SA Proper Shaders](https://www.patreon.com/djjr). Without this add-on, the upscaler is turned off as soon as [MoonLoader](https://www.blast.hk/moonloader/) is installed.
 
 This is one part of [my custom GTA San Andreas mod set](https://github.com/Jorl17/gtasa-mods), the way in which I play the game.
 
@@ -25,11 +25,11 @@ I normally install my whole game with [App Recipes](https://github.com/Jorl17/ap
 
 ## How it works
 
-**The problem.** MoonLoader puts an object of its own in front of the Direct3D 9 device, for scripts that draw on the screen. Proper Shaders turns its upscaler off when the device is not the original one of `d3d9.dll`. [HDR Output](https://github.com/Jorl17/gtasa-hdr-output) also needs the upscaler for its highlights.
+**The problem.** [MoonLoader](https://www.blast.hk/moonloader/) puts an object of its own in front of the Direct3D 9 device, for scripts that draw on the screen. [Proper Shaders](https://www.patreon.com/djjr) turns its upscaler off when the device is not the original one of `d3d9.dll`. [HDR Output](https://github.com/Jorl17/gtasa-hdr-output) also needs the upscaler for its highlights.
 
-**The fix.** MoonLoader first stores the device for itself and then gives its own object to the game. We remove the second step in memory, so the game keeps the original device.
+**The fix.** [MoonLoader](https://www.blast.hk/moonloader/) first stores the device for itself and then gives its own object to the game. We remove the second step in memory, so the game keeps the original device.
 
-**What no longer works.** Scripts still run, because MoonLoader runs them from `CGame::Process`. But the script events for drawing and for a lost device do not happen, so a script that draws on the screen with them shows nothing. [Project Birds](https://www.patreon.com/c/MrRealistic) does not use these events.
+**What no longer works.** Scripts still run, because [MoonLoader](https://www.blast.hk/moonloader/) runs them from `CGame::Process`. But the script events for drawing and for a lost device do not happen, so a script that draws on the screen with them shows nothing. [Project Birds](https://www.patreon.com/c/MrRealistic) does not use these events.
 
 ### Addresses in gta_sa.exe 1.0 US
 
@@ -49,7 +49,7 @@ The offsets count from the start of the loaded file:
 
 ## Build and tests
 
-Put the `bin` folder of llvm-mingw in `PATH` and run this in a shell such as Git Bash:
+Put the `bin` folder of [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) in `PATH` and run this in a shell such as [Git Bash](https://git-scm.com/downloads):
 
     sh build.sh
 
