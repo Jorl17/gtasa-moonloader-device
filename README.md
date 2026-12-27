@@ -1,15 +1,15 @@
 # MoonLoader Device
 
-MoonLoader leaves the graphics device alone, so the upscaler of Proper Shaders stays on.
+[MoonLoader](https://www.blast.hk/moonloader/) leaves the graphics device alone, so the upscaler of [Proper Shaders](https://www.patreon.com/djjr) stays on.
 
 An add-on for GTA San Andreas. It is part of [my custom GTA San Andreas mod set](https://github.com/Jorl17/gtasa-mods), the way in which I play the game. That repository lists all the parts.
 
 ## What you need
 
 - GTA San Andreas **1.0 US** (`gta_sa.exe`). Other versions have other addresses, and Steam and Rockstar copies must be downgraded first.
-- [Mod Loader](https://github.com/thelink2012/modloader) and an ASI loader.
-- MoonLoader 026.
-- SA Proper Shaders 12-26 by Junior_Djjr and Jéssica Natália ([Patreon](https://www.patreon.com/djjr)).
+- [Mod Loader](https://github.com/thelink2012/modloader) and an [ASI loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader).
+- [MoonLoader](https://www.blast.hk/moonloader/) 026.
+- [SA Proper Shaders](https://www.patreon.com/djjr) 12-26 by Junior_Djjr and Jéssica Natália.
 
 ## Install
 
@@ -30,7 +30,7 @@ on the upscaler.
 
 MoonLoader stores the device for itself and then gives its own object to the game. We remove the second step, so the
 game keeps the device. Scripts still run, because MoonLoader runs them from CGame::Process, but the script events for
-drawing and for a lost device do not happen. Project Birds uses none of them.
+drawing and for a lost device do not happen. [Project Birds](https://www.patreon.com/c/MrRealistic) uses none of them.
 
 AppRecipes.MoonLoaderDevice.log, next to the .asi, contains whether the change was made.
 
